@@ -12,5 +12,13 @@ public class TreesetDemo {
         System.out.println(ts);
         System.out.println(ts.descendingSet());
 
+        // set methods
+        System.out.println(ts.first());
+        System.out.println(ts.last());
+        System.out.println(ts.size());
+        System.out.println(ts.isEmpty());
+        System.out.println(ts.contains("keerthi"));
+        System.out.println(ts.remove("keerthi"));
+
     }
 }
